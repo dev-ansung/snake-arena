@@ -1,0 +1,21 @@
+[project]
+name = "snake-arena"
+version = "0.1.0"
+description = "Snake game benchmark arena with pluggable AI strategies"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+arena = "snake_arena.arena:main"
+snake-arena = "snake_arena.arena:main"
+leaderboard = "snake_arena.leaderboard:run_leaderboard_cli"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]

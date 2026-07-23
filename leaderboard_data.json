@@ -1,0 +1,122 @@
+{
+  "GreedySnakeAI": {
+    "results": {
+      "8x8": {
+        "grid_size": 8,
+        "runs": 10,
+        "win_rate": "0%",
+        "win_rate_num": 0.0,
+        "avg_length": 16.7,
+        "min_length": 10,
+        "max_length": 24,
+        "avg_moves": 83.7,
+        "min_moves": 35,
+        "max_moves": 130,
+        "status": "self collision at (0, 3)"
+      },
+      "10x10": {
+        "grid_size": 10,
+        "runs": 10,
+        "win_rate": "0%",
+        "win_rate_num": 0.0,
+        "avg_length": 23.0,
+        "min_length": 10,
+        "max_length": 39,
+        "avg_moves": 164.6,
+        "min_moves": 52,
+        "max_moves": 309,
+        "status": "self collision at (4, 5)"
+      }
+    }
+  },
+  "HamiltonianSnakeAI": {
+    "results": {
+      "8x8": {
+        "grid_size": 8,
+        "runs": 10,
+        "win_rate": "100%",
+        "win_rate_num": 100.0,
+        "avg_length": 64.0,
+        "min_length": 64,
+        "max_length": 64,
+        "avg_moves": 658.8,
+        "min_moves": 564,
+        "max_moves": 713,
+        "status": "Victory"
+      },
+      "10x10": {
+        "grid_size": 10,
+        "runs": 10,
+        "win_rate": "100%",
+        "win_rate_num": 100.0,
+        "avg_length": 100.0,
+        "min_length": 100,
+        "max_length": 100,
+        "avg_moves": 1579.3,
+        "min_moves": 1441,
+        "max_moves": 1681,
+        "status": "Victory"
+      }
+    }
+  },
+  "SuperHamiltonianAI": {
+    "results": {
+      "8x8": {
+        "grid_size": 8,
+        "runs": 10,
+        "win_rate": "100%",
+        "win_rate_num": 100.0,
+        "avg_length": 64.0,
+        "min_length": 64,
+        "max_length": 64,
+        "avg_moves": 658.8,
+        "min_moves": 564,
+        "max_moves": 713,
+        "status": "Victory"
+      },
+      "10x10": {
+        "grid_size": 10,
+        "runs": 10,
+        "win_rate": "100%",
+        "win_rate_num": 100.0,
+        "avg_length": 100.0,
+        "min_length": 100,
+        "max_length": 100,
+        "avg_moves": 1579.3,
+        "min_moves": 1441,
+        "max_moves": 1681,
+        "status": "Victory"
+      }
+    }
+  },
+  "MyCustomAI": {
+    "results": {
+      "8x8": {
+        "grid_size": 8,
+        "runs": 10,
+        "win_rate": "100%",
+        "win_rate_num": 100.0,
+        "avg_length": 64.0,
+        "min_length": 64,
+        "max_length": 64,
+        "avg_moves": 658.8,
+        "min_moves": 564,
+        "max_moves": 713,
+        "status": "Victory"
+      },
+      "10x10": {
+        "grid_size": 10,
+        "runs": 10,
+        "win_rate": "100%",
+        "win_rate_num": 100.0,
+        "avg_length": 100.0,
+        "min_length": 100,
+        "max_length": 100,
+        "avg_moves": 1579.3,
+        "min_moves": 1441,
+        "max_moves": 1681,
+        "status": "Victory"
+      }
+    }
+  }
+}
